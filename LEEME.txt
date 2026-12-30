@@ -1,0 +1,16 @@
+EMBAPLAST GUATEMALA   |   ENTREGA V2
+
+PUBLICAR
+Descomprime el paquete completo. En Netlify usa la carpeta Web. En GitHub Pages sube el contenido de Web, con index.html al nivel principal. Conserva el editor y esta guía fuera de la carpeta publicada. El sitio también funciona con alojamiento estático sin instalar dependencias.
+
+REVISAR
+Abre Web/index.html y selecciona una categoría. En Ver ficha y cotizar, escribe medidas, color, calibre, unidad y cantidad. Puedes agregar varias presentaciones del mismo producto, editar cada línea y descargar una solicitud. WhatsApp y correo abren un borrador con el detalle. El cliente debe enviarlo. El PDF se adjunta manualmente si se desea. El sitio conserva los datos de la solicitud en el navegador. Los precios y las existencias se confirman con ventas.
+
+ADMINISTRAR
+Abre Embaplast-Editor.html en Chrome o Edge en computadora. Las 42 fichas y fotos van incluidas. Selecciona una, actualiza nombre y especificaciones en ambos idiomas y cambia su imagen si procede. En Enlaces oficiales se pueden completar las redes sociales. Guarda cada ficha antes de elegir otra.
+1. Usa Guardar editor actualizado y conserva ese nuevo HTML para la próxima edición.
+2. Usa Generar ZIP para publicar. Descomprime y publica el contenido del ZIP generado en el alojamiento. El editor genera versiones actualizadas de los catálogos PDF con una plantilla simplificada. Conserva los originales de esta entrega si necesitas la edición con índice y enlaces individuales.
+El editor local no requiere cuenta y no cambia el sitio en vivo automáticamente.
+
+ANTES DEL LANZAMIENTO
+Conecta embaplastgt.com al alojamiento y verifica HTTPS. Los metadatos y la imagen de WhatsApp usan ese dominio. Confirma el pin de la entrada, el horario y las URLs de Facebook e Instagram con la empresa. El mapa y las rutas buscan la dirección facilitada, sin coordenadas verificadas. El mapa necesita conexión y que el navegador permita Google Maps. Las imágenes de portada, sectores y categorías son ilustrativas. Las fichas se basan en el material suministrado por Embaplast.

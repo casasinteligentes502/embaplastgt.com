@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://embaplastgt.com/sitemap.xml
